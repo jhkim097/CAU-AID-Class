@@ -37,7 +37,7 @@ Ensure you have the following installed:
 ## Usage
 1. Run the script:
    ```bash
-   lec13_base.py
+   python lec13_base.py
    ```
 2. Enter the number of neighbors (`k`) when prompted.
 3. View the model's accuracy and balanced accuracy in the console.
@@ -61,6 +61,6 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by [jhkim097](https://github.com/jhkim097)
+Developed by [김준형](https://github.com/jhkim097)
 
 ---
