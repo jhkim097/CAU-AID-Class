@@ -21,7 +21,7 @@ Ensure you have the following installed:
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourname/CAU-AID-Class.git
+   git clone https://github.com/jhkim097/CAU-AID-Class.git
    ```
 2. Navigate to the project directory:
    ```bash
@@ -61,6 +61,6 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by [Your Name]()
+Developed by [Your Name](https://github.com/jhkim097)
 
 ---
