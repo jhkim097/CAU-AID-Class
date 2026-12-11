@@ -58,7 +58,7 @@ Predicted Label: Virginica
 - Modify the dataset loading path in the script if necessary.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
 ## Author
 Developed by [김준형](https://github.com/jhkim097)
