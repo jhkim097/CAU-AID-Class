@@ -61,6 +61,6 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by [Your Name](https://github.com/jhkim097)
+Developed by [jhkim097](https://github.com/jhkim097)
 
 ---
